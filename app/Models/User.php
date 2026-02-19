@@ -46,4 +46,9 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    public function imageGenerations()
+    {
+        return $this->hasMany(ImageGeneration::class);
+    }
 }
